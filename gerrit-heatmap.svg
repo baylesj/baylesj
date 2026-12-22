@@ -391,7 +391,7 @@ rect.week { stroke: none; }
   <rect x="664" y="67" width="10" height="10" rx="2" class="week l4"><title>5 CLs, 10 reviews – 2026-12-01</title></rect>
   <rect x="664" y="80" width="10" height="10" rx="2" class="week l4"><title>17 CLs, 30 reviews – 2026-12-02</title></rect>
   <rect x="664" y="93" width="10" height="10" rx="2" class="week l4"><title>13 CLs, 22 reviews – 2026-12-03</title></rect>
-  <rect x="664" y="106" width="10" height="10" rx="2" class="week l4"><title>1 CL, 21 reviews – 2026-12-04</title></rect>
+  <rect x="664" y="106" width="10" height="10" rx="2" class="week l4"><title>1 CL, 20 reviews – 2026-12-04</title></rect>
   <rect x="664" y="119" width="10" height="10" rx="2" class="week l4"><title>7 CLs, 16 reviews – 2026-12-05</title></rect>
   <rect x="664" y="132" width="10" height="10" rx="2" class="week l3"><title>5 reviews – 2026-12-06</title></rect>
   <rect x="677" y="54" width="10" height="10" rx="2" class="week l4"><title>3 CLs, 14 reviews – 2026-12-07</title></rect>
@@ -401,15 +401,15 @@ rect.week { stroke: none; }
   <rect x="677" y="106" width="10" height="10" rx="2" class="week l4"><title>14 CLs, 9 reviews – 2026-12-11</title></rect>
   <rect x="677" y="119" width="10" height="10" rx="2" class="week l4"><title>7 CLs, 6 reviews – 2026-12-12</title></rect>
   <rect x="677" y="132" width="10" height="10" rx="2" class="week l2"><title>1 CL, 1 review – 2026-12-13</title></rect>
-  <rect x="690" y="54" width="10" height="10" rx="2" class="week l4"><title>14 reviews – 2026-12-14</title></rect>
-  <rect x="690" y="67" width="10" height="10" rx="2" class="week l4"><title>16 reviews – 2026-12-15</title></rect>
+  <rect x="690" y="54" width="10" height="10" rx="2" class="week l4"><title>13 reviews – 2026-12-14</title></rect>
+  <rect x="690" y="67" width="10" height="10" rx="2" class="week l4"><title>15 reviews – 2026-12-15</title></rect>
   <rect x="690" y="80" width="10" height="10" rx="2" class="week l4"><title>2 CLs, 28 reviews – 2026-12-16</title></rect>
   <rect x="690" y="93" width="10" height="10" rx="2" class="week l4"><title>12 CLs, 21 reviews – 2026-12-17</title></rect>
-  <rect x="690" y="106" width="10" height="10" rx="2" class="week l4"><title>10 CLs, 24 reviews – 2026-12-18</title></rect>
-  <rect x="690" y="119" width="10" height="10" rx="2" class="week l4"><title>5 CLs, 10 reviews – 2026-12-19</title></rect>
-  <rect x="690" y="132" width="10" height="10" rx="2" class="week l3"><title>4 reviews – 2026-12-20</title></rect>
-  <rect x="703" y="54" width="10" height="10" rx="2" class="week l4"><title>8 reviews – 2026-12-21</title></rect>
-  <rect x="703" y="67" width="10" height="10" rx="2" class="week l0"><title>No activity – 2026-12-22</title></rect>
+  <rect x="690" y="106" width="10" height="10" rx="2" class="week l4"><title>10 CLs, 21 reviews – 2026-12-18</title></rect>
+  <rect x="690" y="119" width="10" height="10" rx="2" class="week l4"><title>5 CLs, 9 reviews – 2026-12-19</title></rect>
+  <rect x="690" y="132" width="10" height="10" rx="2" class="week l2"><title>3 reviews – 2026-12-20</title></rect>
+  <rect x="703" y="54" width="10" height="10" rx="2" class="week l4"><title>6 CLs, 19 reviews – 2026-12-21</title></rect>
+  <rect x="703" y="67" width="10" height="10" rx="2" class="week l4"><title>12 CLs, 18 reviews – 2026-12-22</title></rect>
   <rect x="703" y="80" width="10" height="10" rx="2" class="week l0"><title>No activity – 2026-12-23</title></rect>
   <rect x="703" y="93" width="10" height="10" rx="2" class="week l0"><title>No activity – 2026-12-24</title></rect>
   <rect x="703" y="106" width="10" height="10" rx="2" class="week l0"><title>No activity – 2026-12-25</title></rect>
@@ -418,5 +418,5 @@ rect.week { stroke: none; }
 </g>
 <text x="16" y="158" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10" fill="var(--muted)">peak: 47/day</text>
 <line x1="16" y1="172" x2="724" y2="172" stroke="var(--border)" stroke-width="1"/>
-<text x="16" y="190" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" fill="var(--text)">1,398 merged · 335/90d · 1,190 reviewed · <tspan fill="#3fb950">+1,416,043</tspan>/<tspan fill="#f85149">−1,332,709</tspan> · 36d streak</text>
+<text x="16" y="190" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" fill="var(--text)">1,416 merged · 349/90d · 1,176 reviewed · <tspan fill="#3fb950">+1,419,947</tspan>/<tspan fill="#f85149">−1,333,377</tspan> · 37d streak</text>
 </svg>
